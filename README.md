@@ -1,4 +1,4 @@
-# Refactoring to Testable Code with the Blackjack Game
+# Clean Code
 
 This is the starter code base for the clean code course.
 
